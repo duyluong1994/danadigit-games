@@ -1,0 +1,20 @@
+/* La Kinh theme: lacquer brown, gold and cinnabar. Colors match Theme.swift in the app.
+   Linked after ../style.css. */
+
+:root {
+  --bg: #120d0a;
+  --bg-2: #221812;
+  --panel: rgba(36, 27, 21, 0.72);
+  --panel-edge: rgba(223, 173, 79, 0.26);
+  --text: #f5ead6;
+  --dim: #c4b299;
+  --accent: #dfad4f;
+  --accent-ink: #211505;
+  --heading: #f3dba6;
+  --glow: rgba(223, 173, 79, 0.16);
+  /* Iowan Old Style draws Vietnamese horns poorly. */
+  --serif: ui-serif, "New York", Georgia, "Times New Roman", serif;
+}
+
+.game-hero { background: radial-gradient(520px 320px at 82% 40%, rgba(223,173,79,.20), transparent 70%), linear-gradient(135deg, #2b1d13, #150f0b); }
+.game-hero::before { display: none; }
