@@ -1,0 +1,20 @@
+/* Tứ Trụ Thư theme: dark paper, cinnabar and bronze. Colors match Shared/Theme.swift in the app.
+   Linked after ../style.css. */
+
+:root {
+  --bg: #150e0b;
+  --bg-2: #241812;
+  --panel: rgba(36, 27, 21, 0.72);
+  --panel-edge: rgba(216, 179, 104, 0.26);
+  --text: #f5ead6;
+  --dim: #c4b299;
+  --accent: #ec917a;
+  --accent-ink: #2a0f0a;
+  --heading: #f4d9a8;
+  --glow: rgba(216, 179, 104, 0.16);
+  /* Iowan Old Style draws Vietnamese horns poorly. */
+  --serif: ui-serif, "New York", Georgia, "Times New Roman", serif;
+}
+
+.game-hero { background: radial-gradient(520px 320px at 82% 40%, rgba(200,72,48,.20), transparent 70%), linear-gradient(135deg, #4a1a12, #1a0f0b); }
+.game-hero::before { display: none; }
